@@ -85,6 +85,10 @@ phpunit
 # Composer
 #-------------------------
 vendor/
+composer.phar
+facil_ci.sqlite
+tmp_*.php
+public/uploads/contratos/*
 
 #-------------------------
 # IDE / Development Files
